@@ -12,7 +12,7 @@ Predicts Titanic passenger survival (binary classification: 0 / 1) using:
 | Model | Key idea |
 |---|---|
 | Logistic Regression | Sigmoid decision boundary — fast, interpretable baseline |
-| Random Forest (200 trees) | Ensemble majority vote — best accuracy on this dataset |
+| Random Forest (200 trees) | Ensemble majority vote — built-in feature importance |
 | Keras Neural Network | 64 → 32 → 1 Dense layers with Dropout — scales to larger data |
 
 All three models are evaluated with accuracy, classification report, confusion matrix, and ROC / AUC curves.
